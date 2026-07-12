@@ -5,8 +5,6 @@ AI & Full Stack Developer
 Currently Building:
 
 🚀 Technova E-Commerce
-🤖 Alpine MediScan AI
-💬 FizNPine AI
 📚 Book Portfolio
 🌐 SmartConnect AI
 
